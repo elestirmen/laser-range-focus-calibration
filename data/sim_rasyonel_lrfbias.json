@@ -1,0 +1,122 @@
+[
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 0,
+  "varyant": "N",
+  "f_hata_px": 2.988702280819325,
+  "dz_medyan": 0.1608152591699561,
+  "dz_rmse": 0.23967963693715452,
+  "egim_cm_per_m": 0.038852950168786184,
+  "sure": 29
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 0,
+  "varyant": "NL",
+  "f_hata_px": 5.2112126964079835,
+  "dz_medyan": -0.23886357832850535,
+  "dz_rmse": 0.2981114795937708,
+  "egim_cm_per_m": -0.07329479045042007,
+  "sure": 28
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 1,
+  "varyant": "N",
+  "f_hata_px": 2.3788874274800946,
+  "dz_medyan": 0.2694105449971147,
+  "dz_rmse": 0.3221634668815263,
+  "egim_cm_per_m": 0.060258778485441845,
+  "sure": 28
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 1,
+  "varyant": "NL",
+  "f_hata_px": 5.010763108119136,
+  "dz_medyan": -0.20385736864035664,
+  "dz_rmse": 0.268762638478038,
+  "egim_cm_per_m": -0.07340314423300216,
+  "sure": 28
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 2,
+  "varyant": "N",
+  "f_hata_px": 2.4468613563792587,
+  "dz_medyan": 0.2554806373566656,
+  "dz_rmse": 0.312467519525397,
+  "egim_cm_per_m": 0.10586402286154398,
+  "sure": 26
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 2,
+  "varyant": "NL",
+  "f_hata_px": 5.23286529331881,
+  "dz_medyan": -0.24467948980585064,
+  "dz_rmse": 0.3053795001186495,
+  "egim_cm_per_m": -0.036164428092948314,
+  "sure": 26
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 3,
+  "varyant": "N",
+  "f_hata_px": 2.6248922385616424,
+  "dz_medyan": 0.23166952597395607,
+  "dz_rmse": 0.2908573370275568,
+  "egim_cm_per_m": 0.07676868075750062,
+  "sure": 28
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 3,
+  "varyant": "NL",
+  "f_hata_px": 4.952414845821977,
+  "dz_medyan": -0.18676874867631454,
+  "dz_rmse": 0.2562979179361283,
+  "egim_cm_per_m": -0.041330694351383035,
+  "sure": 28
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 4,
+  "varyant": "N",
+  "f_hata_px": 3.145357796789085,
+  "dz_medyan": 0.1340715810666353,
+  "dz_rmse": 0.21983046487734503,
+  "egim_cm_per_m": 0.05152607208535181,
+  "sure": 26
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 4,
+  "varyant": "NL",
+  "f_hata_px": 5.0061265577091945,
+  "dz_medyan": -0.2009541226678877,
+  "dz_rmse": 0.2666931784937144,
+  "egim_cm_per_m": -0.043256804829608864,
+  "sure": 26
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 5,
+  "varyant": "N",
+  "f_hata_px": 2.241029130227389,
+  "dz_medyan": 0.2972390479333882,
+  "dz_rmse": 0.3440290010924581,
+  "egim_cm_per_m": 0.09434861321636007,
+  "sure": 28
+ },
+ {
+  "kosul": "rasyonel_lrfbias",
+  "tekrar": 5,
+  "varyant": "NL",
+  "f_hata_px": 5.069184854849482,
+  "dz_medyan": -0.21183638787347547,
+  "dz_rmse": 0.27272526161680444,
+  "egim_cm_per_m": -0.05009949717569964,
+  "sure": 27
+ }
+]

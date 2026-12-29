@@ -1,0 +1,202 @@
+[
+ {
+  "kosul": "dogru",
+  "tekrar": 0,
+  "varyant": "N",
+  "f_hata_px": 0.5791493100334719,
+  "dz_medyan": -0.10405652236691765,
+  "dz_rmse": 0.1881442335535127,
+  "egim_cm_per_m": -0.005683479873490719,
+  "sure": 40
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 0,
+  "varyant": "NL",
+  "f_hata_px": 0.1111210568660681,
+  "dz_medyan": -0.020195327894967363,
+  "dz_rmse": 0.15254079810243446,
+  "egim_cm_per_m": 0.018384989502943143,
+  "sure": 39
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 1,
+  "varyant": "N",
+  "f_hata_px": 0.34425637955382626,
+  "dz_medyan": -0.054026220105761524,
+  "dz_rmse": 0.17204428915200032,
+  "egim_cm_per_m": -0.03466445711052077,
+  "sure": 46
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 1,
+  "varyant": "NL",
+  "f_hata_px": 0.013776471032088011,
+  "dz_medyan": 0.00551598016856758,
+  "dz_rmse": 0.1580816188385206,
+  "egim_cm_per_m": -0.019952876352803378,
+  "sure": 39
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 2,
+  "varyant": "N",
+  "f_hata_px": -0.06722345293201215,
+  "dz_medyan": 0.017123912304690236,
+  "dz_rmse": 0.16291040334958531,
+  "egim_cm_per_m": 0.005846573189770206,
+  "sure": 44
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 2,
+  "varyant": "NL",
+  "f_hata_px": 0.10690647858996272,
+  "dz_medyan": -0.014758469665451912,
+  "dz_rmse": 0.15745351377333275,
+  "egim_cm_per_m": -0.008560744884525743,
+  "sure": 41
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 3,
+  "varyant": "N",
+  "f_hata_px": -0.12618682841684858,
+  "dz_medyan": 0.027388099390407206,
+  "dz_rmse": 0.16462302763271086,
+  "egim_cm_per_m": -0.002206338061929964,
+  "sure": 42
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 3,
+  "varyant": "NL",
+  "f_hata_px": 0.05126136683747973,
+  "dz_medyan": -0.005051254924950399,
+  "dz_rmse": 0.15661381694722648,
+  "egim_cm_per_m": -0.01125310952812865,
+  "sure": 45
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 4,
+  "varyant": "N",
+  "f_hata_px": -0.14920266413582794,
+  "dz_medyan": 0.025442616916585337,
+  "dz_rmse": 0.1645976033791197,
+  "egim_cm_per_m": 0.016125038232186896,
+  "sure": 40
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 4,
+  "varyant": "NL",
+  "f_hata_px": -0.09550861044340309,
+  "dz_medyan": 0.01493525878520785,
+  "dz_rmse": 0.15877863016232488,
+  "egim_cm_per_m": 0.014523838321669274,
+  "sure": 47
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 5,
+  "varyant": "N",
+  "f_hata_px": 0.04053457330292076,
+  "dz_medyan": -0.01108482509690134,
+  "dz_rmse": 0.1597584441483221,
+  "egim_cm_per_m": 0.013307856469689773,
+  "sure": 47
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 5,
+  "varyant": "NL",
+  "f_hata_px": -0.021322704335489107,
+  "dz_medyan": -0.0008236577335232198,
+  "dz_rmse": 0.1546419865526704,
+  "egim_cm_per_m": 0.016159511588202648,
+  "sure": 49
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 6,
+  "varyant": "N",
+  "f_hata_px": -0.2674523570628935,
+  "dz_medyan": 0.04833825532112179,
+  "dz_rmse": 0.16853347308517583,
+  "egim_cm_per_m": 0.001990591122390601,
+  "sure": 46
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 6,
+  "varyant": "NL",
+  "f_hata_px": -0.023404442902801748,
+  "dz_medyan": 0.0037830859684304663,
+  "dz_rmse": 0.15590524512582182,
+  "egim_cm_per_m": -0.009325286714766751,
+  "sure": 43
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 7,
+  "varyant": "N",
+  "f_hata_px": -0.453055936400915,
+  "dz_medyan": 0.08067431763678456,
+  "dz_rmse": 0.17965362045132674,
+  "egim_cm_per_m": 0.03522544174683914,
+  "sure": 42
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 7,
+  "varyant": "NL",
+  "f_hata_px": 0.01585010764438266,
+  "dz_medyan": -0.005029288111962238,
+  "dz_rmse": 0.15551537837482043,
+  "egim_cm_per_m": 0.01014488874015578,
+  "sure": 46
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 8,
+  "varyant": "N",
+  "f_hata_px": -0.19426919425245615,
+  "dz_medyan": 0.0258351362903273,
+  "dz_rmse": 0.16125665305065892,
+  "egim_cm_per_m": 0.025167342469444774,
+  "sure": 41
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 8,
+  "varyant": "NL",
+  "f_hata_px": -0.0904008124784923,
+  "dz_medyan": 0.006326971548340055,
+  "dz_rmse": 0.1535637453941573,
+  "egim_cm_per_m": 0.018705724347256366,
+  "sure": 39
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 9,
+  "varyant": "N",
+  "f_hata_px": 0.4576691419863437,
+  "dz_medyan": -0.08607398089409202,
+  "dz_rmse": 0.18494186380275657,
+  "egim_cm_per_m": -0.025782992731735836,
+  "sure": 43
+ },
+ {
+  "kosul": "dogru",
+  "tekrar": 9,
+  "varyant": "NL",
+  "f_hata_px": 0.04047596320287994,
+  "dz_medyan": -0.011734182575143137,
+  "dz_rmse": 0.15825508467359428,
+  "egim_cm_per_m": -0.004774122072699393,
+  "sure": 42
+ }
+]

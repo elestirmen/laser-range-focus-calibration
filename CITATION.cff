@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the archive below."
+type: dataset
+title: "Data and code for \"Laser range constraints and focus calibration for nadir UAV photogrammetry without ground control\""
+authors:
+  - family-names: "Arık"
+    given-names: "Ahmet Ertuğrul"
+    affiliation: "Cappadocia University"
+    orcid: "https://orcid.org/0000-0002-7952-4311"
+doi: 10.5281/zenodo.25755545
+date-released: "2026-12-29"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/elestirmen/laser-range-focus-calibration"
+keywords:
+  - UAV photogrammetry
+  - laser rangefinder
+  - bundle adjustment
+  - self-calibration
+  - autofocus
+  - precise point positioning

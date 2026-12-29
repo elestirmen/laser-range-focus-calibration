@@ -1,0 +1,77 @@
+{
+ "gorev": "kt",
+ "kural": {
+  "bosluk": 3,
+  "en_az_birim": 20,
+  "grup_aralik": 2,
+  "en_az_blok": 150,
+  "karma_adim": 8,
+  "karma_en_az": 40
+ },
+ "bloklar": [
+  {
+   "ad": "b_001lp20-21_004lp21-21",
+   "gun": "20261122",
+   "spec": [
+    "001:20-21",
+    "004:21-21"
+   ],
+   "n": 501,
+   "lp_medyan": 21.0,
+   "lp_aralik": [
+    20,
+    21
+   ]
+  },
+  {
+   "ad": "b_003_006lp28-28",
+   "gun": "20261122",
+   "spec": [
+    "003",
+    "006:28-28"
+   ],
+   "n": 410,
+   "lp_medyan": 28.0,
+   "lp_aralik": [
+    28,
+    29
+   ]
+  }
+ ],
+ "disarida_kalan_gruplar": [
+  {
+   "ad": "b_004lp34-34",
+   "gun": "20261122",
+   "spec": [
+    "004:34-34"
+   ],
+   "n": 33,
+   "lp_medyan": 34.0,
+   "lp_aralik": [
+    34,
+    34
+   ]
+  }
+ ],
+ "atilan_kumeler": [
+  {
+   "gun": "20261122",
+   "uc": "001",
+   "a": 33,
+   "b": 33,
+   "n": 1,
+   "lp_medyan": 33.0,
+   "neden": "odak gecisi (< 20 kare)"
+  },
+  {
+   "gun": "20261122",
+   "uc": "006",
+   "a": 21,
+   "b": 21,
+   "n": 2,
+   "lp_medyan": 21.0,
+   "neden": "odak gecisi (< 20 kare)"
+  }
+ ],
+ "karma": []
+}

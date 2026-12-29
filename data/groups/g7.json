@@ -1,0 +1,55 @@
+{
+ "gorev": "g7",
+ "kural": {
+  "bosluk": 3,
+  "en_az_birim": 20,
+  "grup_aralik": 2,
+  "en_az_blok": 150,
+  "karma_adim": 8,
+  "karma_en_az": 40
+ },
+ "bloklar": [
+  {
+   "ad": "b_001_002_004lp33-33_008",
+   "gun": "20261125",
+   "spec": [
+    "001",
+    "002",
+    "004:33-33",
+    "008"
+   ],
+   "n": 855,
+   "lp_medyan": 32.0,
+   "lp_aralik": [
+    31,
+    34
+   ]
+  },
+  {
+   "ad": "b_006",
+   "gun": "20261125",
+   "spec": [
+    "006"
+   ],
+   "n": 248,
+   "lp_medyan": 35.0,
+   "lp_aralik": [
+    34,
+    35
+   ]
+  }
+ ],
+ "disarida_kalan_gruplar": [],
+ "atilan_kumeler": [
+  {
+   "gun": "20261125",
+   "uc": "004",
+   "a": 23,
+   "b": 23,
+   "n": 1,
+   "lp_medyan": 23.0,
+   "neden": "odak gecisi (< 20 kare)"
+  }
+ ],
+ "karma": []
+}

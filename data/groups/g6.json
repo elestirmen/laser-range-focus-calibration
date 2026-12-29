@@ -1,0 +1,31 @@
+{
+ "gorev": "g6",
+ "kural": {
+  "bosluk": 3,
+  "en_az_birim": 20,
+  "grup_aralik": 2,
+  "en_az_blok": 150,
+  "karma_adim": 8,
+  "karma_en_az": 40
+ },
+ "bloklar": [
+  {
+   "ad": "b_016_017_018",
+   "gun": "20261120",
+   "spec": [
+    "016",
+    "017",
+    "018"
+   ],
+   "n": 830,
+   "lp_medyan": 23.0,
+   "lp_aralik": [
+    21,
+    23
+   ]
+  }
+ ],
+ "disarida_kalan_gruplar": [],
+ "atilan_kumeler": [],
+ "karma": []
+}

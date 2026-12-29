@@ -1,0 +1,46 @@
+{
+ "blok_sayisi": 8,
+ "sonucsuz": [],
+ "P1": {
+  "her_blok_025m": true,
+  "her_blok_35yoa": true,
+  "rms_m": 0.093,
+  "rms_013": true,
+  "rms_N_m": 0.915,
+  "rms_NL_m": 0.288,
+  "NLb_kucuk_N": true,
+  "aralik": [
+   -0.097,
+   0.206
+  ]
+ },
+ "P2": {
+  "NL_negatif_oran": 1.0,
+  "NL_negatif_090": true,
+  "NLb_eksi_NL_aralik": [
+   0.23500000000000001,
+   0.274
+  ],
+  "NLb_eksi_NL_020_040": true
+ },
+ "P3": {
+  "artik_rms_px": 1.24,
+  "rms_2px": true,
+  "en_buyuk_px": 2.61,
+  "hepsi_4px": true
+ },
+ "P4": {
+  "en_kucuk_oran": 2.22,
+  "hepsi_2": true
+ },
+ "P5": {
+  "beta_medyan_pct": 0.085,
+  "medyan_006_013": true,
+  "hepsi_003_016": false,
+  "aralik": [
+   0.003,
+   0.119
+  ]
+ },
+ "P6": []
+}

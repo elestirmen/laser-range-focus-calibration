@@ -1,0 +1,25 @@
+﻿id,block_description,date_2026,pattern,images,median_depth_m,gsd_cm,strips,image_spacing_m,overlap_percent,lens_position,PPP_IAR
+Ürgüp,Ürgüp,10 Oct,"SO, 4 batteries",966,337,9.1,"84°, 270 m",75,76-81 / 36-49,23 (20-26),51%
+Karlık Dağ,Karlık Dağ,21 Oct,"SO, 3 batteries",892,275,7.4,"129°, 232 m (one 458 m gap)",64,77-81 / 37-49,32 (29-32),70%
+MP 001+002,Mustafapaşa 001+002,20 Oct,"SO, 2 batteries",966,120,3.2,"45°, 45 m",25,79-82 / 71-75,29 (28-32),51%
+MP 003,Mustafapaşa 003,20 Oct,"SO, 1 battery",478,120,3.2,"45°, 45 m",25,79-82 / 71-75,28 (27-28),51%
+TERCOM,TERCOM 006+009+010,24 Oct,"nadir lines, 3 heights",721,125,3.4,"irregular (zigzags, valley sections)",77 (every 6th image),39-83 / flights overlap 26-48,16 (15-17),84%
+D2 001,Damsa D2 001,25 Oct,"SO, TF",328,294,7.9,"96°, 231 m",64,76-81 / 35-49,29 (26-29),72%
+D2 003,Damsa D2 003,25 Oct,"SO, TF",332,298,8.0,"96°, 231 m",64,76-81 / 36-48,23 (23-24),72%
+D2 005,Damsa D2 005,25 Oct,"SO, TF",261,289,7.8,"96°, 231 m",64,76-81 / 35-48,20 (19-21),72%
+D2 007,Damsa D2 007,25 Oct,"SO, TF",211,290,7.8,"96°, 231 m",64,75-81 / 32-48,28 (27-29),72%
+D1 002-004,Damsa D1 002-004,31 Oct,"SO, TF, 3 batteries",890,284,7.7,"86°, 231 m",64,76-80 / 35-47,22 (21-22),78%
+D3 006,Damsa D3 006,31 Oct,"SO, TF",361,283,7.6,"68°, 231 m",64,77-81 / 37-49,23 (23-24),85%
+D3 007b,Damsa D3 007b,31 Oct,"as D3 006, after refocus",244,282,7.6,"68°, 231 m",64,76-81 / 36-49,19 (18-19),85%
+D3 008,Damsa D3 008,31 Oct,"SO, TF",156,285,7.7,"68°, 232 m",64,77-81 / 37-49,26 (26),85%
+D4 001+005,Damsa D4 001+005,1 Nov,"SO, TF, 2 batteries",524,311,8.4,"70°, 231 m (one 464 m gap)",64,78-82 / 40-52,31 (30-32),27%
+D4 002,Damsa D4 002,1 Nov,"SO, TF",295,287,7.7,"70°, 231 m",64,77-82 / 39-51,29 (28-29),27%
+D4 004b,Damsa D4 004b,1 Nov,"as D4 002, after refocus",208,312,8.4,"70°, 231 m (third strip 1.85 km away)",64,77-82 / 39-51 (one pair),18 (17-18),27%
+D5 001+004,Damsa D5 001+004,18 Nov,"SO, TF, 2 batteries",187,260,7.0,"154°, 231 m; two parts 0.7 km apart",47,82-86 / 35-48,27 (27-28),0%
+D5 009+011,Damsa D5 009+011,20 Nov,"SO, TF, 2 batteries",653,298,8.0,"156°, 232 m",64,77-81 / 39-48,25 (24-26),27%
+D5 013+014,Damsa D5 013+014,20 Nov,"SO, TF, 2 batteries",386,290,7.8,"156°, 232 m",64,76-81 / 35-49,28 (27-29),27%
+D6 016-018,Damsa D6 016-018,20 Nov,"SO, TF, 3 batteries",830,291,7.8,"162°, 232 m",64,77-81 / 37-49,23 (21-23),85%
+KT 001+004,Karlık-Tağar 001+004,22 Nov,"SO, TF, 2 batteries",501,264,7.1,"90°, 231 m; two parts 1.2 km apart",64,75-81 / 33-50,21 (20-21),0%
+KT 003+006,Karlık-Tağar 003+006,22 Nov,"SO, TF, 2 batteries",410,305,8.2,"90°, 231 m; two parts 1.4 km apart",64,75-81 / 33-49,28 (28-29),0%
+D7 group,Damsa D7 001+002+004+008,25 Nov,"SO, TF, 4 batteries",855,307,8.3,"59°, 231 m; flight 008 0.9 km away",64,76-82 / 34-50,32 (31-34),14%
+D7 006,Damsa D7 006,25 Nov,"SO, TF",248,265,7.1,"59°, 232 m",64,76-82 / 34-50,35 (34-35),14%
